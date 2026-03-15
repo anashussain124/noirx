@@ -1,0 +1,8 @@
+export interface BookingData {
+  serviceId: string;
+  date: string;
+  time: string;
+  name: string;
+  phone: string;
+  notes?: string;
+}

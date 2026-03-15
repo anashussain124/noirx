@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-noir: #0D0D0D;
+  --color-gold: #C9A96A;
+  --color-cream: #F7F5F2;
+
+  --color-background: var(--color-cream);
+  --color-foreground: var(--color-noir);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme inline {
+    --color-background: var(--color-noir);
+    --color-foreground: var(--color-cream);
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans), sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif), serif;
+  }
+}
